@@ -1,3 +1,4 @@
+/* eslint-disable @next/next/no-img-element */
 "use client";
 import { motion } from "framer-motion";
 import { ArrowRight, GraduationCap, Mail } from "lucide-react";
@@ -26,7 +27,7 @@ export default function Hero() {
             className="text-5xl md:text-7xl font-extrabold tracking-tighter mb-6 leading-[1.1]"
           >
             Орозали кызы <br />
-            <span className="bg-gradient-to-r from-purple-400 via-pink-500 to-red-500 bg-clip-text text-transparent">
+            <span className="bg-linear-to-r from-purple-400 via-pink-500 to-red-500 bg-clip-text text-transparent">
               Рукия
             </span>
           </motion.h1>
@@ -69,8 +70,8 @@ export default function Hero() {
           transition={{ delay: 0.2, type: "spring" }}
           className="relative flex-1 flex justify-center md:justify-end"
         >
-          <div className="relative w-72 h-72 md:w-[420px] md:h-[420px]">
-            <div className="absolute inset-0 bg-gradient-to-tr from-purple-500/20 to-pink-500/20 rounded-[40px] rotate-6 blur-2xl transition-transform hover:rotate-3 duration-500" />
+          <div className="relative w-72 h-72 md:w-105 md:h-105">
+            <div className="absolute inset-0 bg-linear-to-tr from-purple-500/20 to-pink-500/20 rounded-[40px] rotate-6 blur-2xl transition-transform hover:rotate-3 duration-500" />
             <div className="absolute -bottom-4 -left-4 w-24 h-24 bg-blue-500/20 rounded-full blur-xl animate-pulse" />
             
             {/* Сүрөт контейнери */}
@@ -78,7 +79,7 @@ export default function Hero() {
               <img 
                 src={Logo.src} 
                 alt="Орозали кызы Рукия"
-                className="w-full h-full object-cover grayscale-[20%] group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700"
+                className="w-full h-full object-cover grayscale-20 group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700"
               />
             </div>
           </div>

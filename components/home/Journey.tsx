@@ -46,7 +46,7 @@ export default function Journey() {
             viewport={{ once: true }}
             transition={{ delay: index * 0.1 }}
             whileHover={{ y: -10 }}
-            className="p-8 rounded-3xl border border-white/5 bg-gradient-to-br from-white/5 to-transparent hover:border-white/20 transition-all group"
+            className="p-8 rounded-3xl border border-white/5 bg-linear-to-br from-white/5 to-transparent hover:border-white/20 transition-all group"
           >
             <h3 className="text-xl font-bold mb-3 group-hover:text-purple-400 transition-colors">{step.title}</h3>
             <p className="text-gray-400 text-sm leading-relaxed mb-6">{step.desc}</p>

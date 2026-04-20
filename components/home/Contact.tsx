@@ -81,7 +81,7 @@ export default function Contact() {
           initial={{ opacity: 0, x: 20 }}
           whileInView={{ opacity: 1, x: 0 }}
           viewport={{ once: true }}
-          className="p-8 rounded-[32px] bg-white/5 border border-white/10 backdrop-blur-sm"
+          className="p-8 rounded-4xl bg-white/5 border border-white/10 backdrop-blur-sm"
         >
           <form onSubmit={handleWhatsAppSend} className="space-y-6">
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">

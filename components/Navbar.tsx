@@ -25,7 +25,7 @@ export default function Navbar() {
 
   return (
     <nav 
-      className={`fixed top-0 w-full z-[100] transition-all duration-300 ${
+      className={`fixed top-0 w-full z-100 transition-all duration-300 ${
         scrolled ? "bg-black/60 backdrop-blur-xl border-b border-white/10 py-3" : "bg-transparent py-5"
       }`}
     >
@@ -34,7 +34,7 @@ export default function Navbar() {
         <motion.span 
           initial={{ opacity: 0, x: -20 }}
           animate={{ opacity: 1, x: 0 }}
-          className="font-black text-2xl tracking-tighter bg-gradient-to-r from-white to-gray-500 bg-clip-text text-transparent"
+          className="font-black text-2xl tracking-tighter bg-linear-to-r from-white to-gray-500 bg-clip-text text-transparent"
         >
           РУКИЯ
         </motion.span>
@@ -50,7 +50,7 @@ export default function Navbar() {
               className="text-sm font-medium text-gray-400 hover:text-white transition-colors relative group"
             >
               {link.name}
-              <span className="absolute -bottom-1 left-0 w-0 h-[1px] bg-purple-500 transition-all group-hover:w-full" />
+              <span className="absolute -bottom-1 left-0 w-0 h-px bg-purple-500 transition-all group-hover:w-full" />
             </motion.a>
           ))}
           <button className="px-5 py-2 bg-white text-black text-xs font-bold rounded-full hover:bg-purple-500 hover:text-white transition-all">
